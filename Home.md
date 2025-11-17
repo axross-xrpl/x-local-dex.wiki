@@ -20,7 +20,7 @@ XRP Ledgerの機能を使い、利用者に色々な「お得」を提供し、�
 近い将来JPYCやそれに近い日本円ステーブルコインが幅広く利用され、XRP Ledgerでも利用可能になることが期待されています。
 LEMONEXは、そういった日本円ステーブルコイン(以下、"XJP"と呼称)を地域通貨に交換し、地方経済の活性化を目指します。
 
-<img width="1103" height="540" alt="lemonex_service" src="https://github.com/user-attachments/assets/110cc659-a1f5-4025-a417-ee2b2c1b15a2" />
+<img width="1000" alt="lemonex_service" src="https://github.com/user-attachments/assets/110cc659-a1f5-4025-a417-ee2b2c1b15a2" />
 
 
 ## 2. 主な機能
