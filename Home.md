@@ -8,7 +8,11 @@ LEMONEX (Local E-Money Exchange) は、「地域×ステーブルコイン」の
 XRP LedgerのCredintials/Permissioned DEXを用いて、実際に地方を訪れた人に「お得な」ステーブルコイン/地域通貨の交換を提供します。
 近い将来に訪れる本格的なステーブルコイン経済の拡大を見据え、 ステーブルコイン/DEXにより地域の経済を活性化し、地域訪問のリピーター増加を狙います。
 
+## 一言でいうと、「地域貢献者証明書があれば、高レートで交換できる限定DEXが使える！10,000円分のステーブルコインで、12,000円分の地域通貨がもらえてお得！！」というコンセプトです。
+
 **※本バージョンではPermissioned DEX機能は開発中で未実装となります。**
+
+参考：[デモ動画](https://www.canva.com/design/DAG49FaOeX8/pJNONQnRkDQq2gR8mSJKfw/edit?utm_content=DAG49FaOeX8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ### 1-1. LEMONEXが解決する課題
 これまで、DAOやNFTなどを利用したWeb3による地方創生の試みはありましたが、Web3に興味のあるユーザーが主な利用層となることが多かったと言えます。
