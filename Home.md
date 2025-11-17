@@ -1,6 +1,8 @@
 # LEMONEX (Local E-Money Exchange) - プロダクト説明書
 XRP Ledgerとステーブルコインで地方を盛り上げよう！
 
+<img width="128" height="128" alt="lemonex logo" src="https://github.com/user-attachments/assets/18b64f62-fc35-4ff6-87ce-643407693da2" />
+
 ## 1. 概要: LEMONEXとは
 LEMONEX (Local E-Money Exchange) は、「地域×ステーブルコイン」の未来を創る、地方創生DEXプラットフォームです。
 XRP LedgerのCredintials/Permissioned DEXを用いて、実際に地方を訪れた人に「お得な」ステーブルコイン/地域通貨の交換を提供します。
