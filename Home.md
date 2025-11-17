@@ -13,6 +13,9 @@ XRP LedgerのCredintials/Permissioned DEXを用いて、実際に地方を訪れ
 **※本バージョンではPermissioned DEX機能は開発中で未実装となります。**
 
 
+参考：[デモ動画](https://www.canva.com/design/DAG49FaOeX8/0almYtVesDd5jp7-XS7qGA/watch?utm_content=DAG49FaOeX8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hfa14db9956)
+
+
 ### 1-1. LEMONEXが解決する課題
 これまで、DAOやNFTなどを利用したWeb3による地方創生の試みはありましたが、Web3に興味のあるユーザーが主な利用層となることが多かったと言えます。
 一方で、多くの地方自治体では人口や訪問者の減少が著しく、デジタル上の住人を増やすといった施策では、地方経済への貢献は限定的でした。
